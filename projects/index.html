@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects | Kaare Yirviel Tietaah</title>
+<meta name="description" content="Projects by Kaare Yirviel Tietaah: digital twins, teaching hardware, PV power electronics, control and embedded systems.">
+<meta name="keywords" content="mechatronics, control systems, digital twin, hardware-in-the-loop, MPPT, SEPIC, Ashesi University, Ghana">
+<meta name="author" content="Kaare Yirviel Tietaah">
+<meta name="theme-color" content="#f2ede3">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Projects | Kaare Yirviel Tietaah">
+<meta property="og:description" content="Projects by Kaare Yirviel Tietaah: digital twins, teaching hardware, PV power electronics, control and embedded systems.">
+<meta property="og:image" content="../assets/img/profilePicture.jpg">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;0,9..144,800;1,9..144,400&family=IBM+Plex+Sans+Condensed:wght@500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap">
+  <div class="dateline"><span>Accra, Ghana</span><span>Vol. 1 · 2026</span><span>Research &amp; Engineering</span></div>
+  <div class="bar">
+    <a class="brand" href="../index.html">K. Y. Tietaah</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="nav" id="site-nav" aria-label="Main"><ul><li><a href="../index.html">Home</a></li><li><a href="../about.html">About</a></li><li><a href="../research.html">Research</a></li><li><a href="../projects/index.html" aria-current="page">Projects</a></li><li><a href="../experience.html">Experience</a></li><li><a href="../cv.html">CV</a></li><li><a href="../contact.html">Contact</a></li></ul></nav>
+  </div>
+</header>
+<main id="main">
+
+<section class="wrap page-head">
+  <h1>Projects</h1>
+  <p class="dek">Research, coursework and service projects, newest first.</p>
+  <hr class="rule">
+</section>
+<section class="wrap section" style="padding-top:36px" aria-label="Project list">
+  <div class="grid">
+  
+    <a class="card" href="../projects/digital-twin.html">
+      <div class="fig zoom contain"><img src="../assets/img/hydraulicTwinSimscape.png" alt="Simscape model of the hydraulic circuit used to cross-check the twin" loading="lazy" decoding="async"></div>
+      <div class="row"><span class="tag on">Ongoing</span><span class="meta">Lead developer, twin architecture</span></div>
+      <h3>Digital Twin of a Hydraulic Test Bench</h3>
+      <p>A simulation model of a hydraulic test bench, built toward hardware-in-the-loop control.</p>
+      <div class="tags"><span class="tag">MATLAB</span><span class="tag">Simulink</span><span class="tag">Simscape Fluids</span><span class="tag">Simcenter Amesim</span></div>
+    </a>
+    <a class="card" href="../projects/modular-bench.html">
+      <div class="fig zoom contain"><img src="../assets/img/modularopenpendulum.jpeg" alt="CAD render of the bench base with the Furuta pendulum attachment mounted" loading="lazy" decoding="async"></div>
+      <div class="row"><span class="tag on">Ongoing</span><span class="meta">Electrical and electronics lead</span></div>
+      <h3>Modular Open-Hardware Mechatronics Bench</h3>
+      <p>One shared base with four swappable attachments for teaching control: servo inertia load, Furuta pendulum, 2-DOF arm and wheeled inverted pendulum.</p>
+      <div class="tags"><span class="tag">SolidWorks</span><span class="tag">Embedded electronics</span><span class="tag">Servo control</span></div>
+    </a>
+    <a class="card" href="../projects/trace.html">
+      <div class="fig zoom "><img src="../assets/img/tracehrdwarelab.jpg" alt="Lab bench with oscilloscope, power supplies, the converter board and a resistive load wired to a laptop" loading="lazy" decoding="async"></div>
+      <div class="row"><span class="tag on">Published</span><span class="meta">First author</span></div>
+      <h3>TRACE: Real-Time PV Characterisation and MPPT</h3>
+      <p>One SEPIC converter sweeps a solar panel’s I/V curve in real time and tracks its maximum power point, without disconnecting the load.</p>
+      <div class="tags"><span class="tag">SEPIC converter</span><span class="tag">IGBT half-bridge</span><span class="tag">ESP32</span><span class="tag">Simulink real-time HIL</span></div>
+    </a>
+    <a class="card" href="../projects/untracked-pv.html">
+      <div class="fig zoom "><img src="../assets/img/aurcposterreallife.jpg" alt="The research poster on an easel at the Ashesi Undergraduate Research Conference" loading="lazy" decoding="async"></div>
+      <div class="row"><span class="tag">Completed</span><span class="meta">Author</span></div>
+      <h3>The Cost of Untracked Solar PV Operation in Ghana</h3>
+      <p>A simulation study of the energy a solar panel loses when its converter runs at a fixed duty cycle instead of tracking the maximum power point.</p>
+      <div class="tags"><span class="tag">MATLAB</span><span class="tag">Simulink</span></div>
+    </a>
+    <a class="card" href="../projects/extremum-seeking.html">
+      <div class="fig zoom contain"><img src="../assets/img/escSimulink.png" alt="Simulink diagram of the extremum-seeking controller with high-pass and low-pass filters, integrator and throttle saturation" loading="lazy" decoding="async"></div>
+      <div class="row"><span class="tag">Completed</span><span class="meta">Course project</span></div>
+      <h3>Extremum-Seeking Control for ABS and Traction</h3>
+      <p>Extremum-seeking control on a Pacejka tyre bicycle model, finding the wheel slip that gives the most grip under braking and acceleration.</p>
+      <div class="tags"><span class="tag">MATLAB</span><span class="tag">Simulink</span><span class="tag">Pacejka tyre model</span></div>
+    </a>
+    <a class="card" href="../projects/embedded-systems.html">
+      <div class="noimg" aria-hidden="true"><b>Cortex-M</b><span>Bare-metal C · FreeRTOS · UART</span></div>
+      <div class="row"><span class="tag">Completed</span><span class="meta">Team of two</span></div>
+      <h3>Remote-Controlled Rover and Smart Water Pump</h3>
+      <p>Two embedded systems on ARM Cortex-M in C, configured at register level: a two-controller rover and a FreeRTOS tank-refill controller.</p>
+      <div class="tags"><span class="tag">STM32 (ARM Cortex-M)</span><span class="tag">C</span><span class="tag">FreeRTOS</span></div>
+    </a>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <span>© 2026 Kaare Yirviel Tietaah</span>
+    <a href="mailto:kaare.tietaah@alumni.ashesi.edu.gh">kaare.tietaah@alumni.ashesi.edu.gh</a>
+  </div>
+  <p class="wrap wip">[site under construction]</p>
+</footer>
+<script src="../js/site.js" defer></script>
+</body>
+</html>

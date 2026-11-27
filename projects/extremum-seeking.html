@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Extremum-Seeking Control for ABS and Traction | Kaare Yirviel Tietaah</title>
+<meta name="description" content="Extremum-seeking control on a Pacejka tyre bicycle model, finding the wheel slip that gives the most grip under braking and acceleration.">
+<meta name="keywords" content="mechatronics, control systems, digital twin, hardware-in-the-loop, MPPT, SEPIC, Ashesi University, Ghana">
+<meta name="author" content="Kaare Yirviel Tietaah">
+<meta name="theme-color" content="#f2ede3">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Extremum-Seeking Control for ABS and Traction | Kaare Yirviel Tietaah">
+<meta property="og:description" content="Extremum-seeking control on a Pacejka tyre bicycle model, finding the wheel slip that gives the most grip under braking and acceleration.">
+<meta property="og:image" content="../assets/img/profilePicture.jpg">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;0,9..144,800;1,9..144,400&family=IBM+Plex+Sans+Condensed:wght@500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap">
+  <div class="dateline"><span>Accra, Ghana</span><span>Vol. 1 · 2026</span><span>Research &amp; Engineering</span></div>
+  <div class="bar">
+    <a class="brand" href="../index.html">K. Y. Tietaah</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="nav" id="site-nav" aria-label="Main"><ul><li><a href="../index.html">Home</a></li><li><a href="../about.html">About</a></li><li><a href="../research.html">Research</a></li><li><a href="../projects/index.html" aria-current="page">Projects</a></li><li><a href="../experience.html">Experience</a></li><li><a href="../cv.html">CV</a></li><li><a href="../contact.html">Contact</a></li></ul></nav>
+  </div>
+</header>
+<main id="main">
+
+<article>
+<section class="wrap page-head">
+  <div class="tags" style="margin-bottom:16px"><span class="tag">Completed</span></div>
+  <h1>Extremum-Seeking Control for ABS and Traction</h1>
+  <p class="dek">Extremum-seeking control on a Pacejka tyre bicycle model, finding the wheel slip that gives the most grip under braking and acceleration.</p>
+  <hr class="rule">
+  <dl class="facts">
+    <div><dt>Role</dt><dd>Course project</dd></div>
+    <div><dt>When</dt><dd>April 2026</dd></div>
+    <div><dt>Status</dt><dd>Completed</dd></div>
+    <div><dt>Tools</dt><dd>MATLAB, Simulink, Pacejka tyre model</dd></div>
+  </dl>
+</section>
+<section class="wrap">
+  <div class="body">
+    <div>
+<h2>What it is</h2>
+<p>Tyre grip peaks at a particular wheel slip, and that peak moves with the road surface. Extremum-seeking control (ESC) finds the peak on its own by perturbing the input and following the gradient of a cost signal, without a model of the surface. I applied it to anti-lock braking (ABS) and traction control on a bicycle vehicle model with Pacejka tyre forces.</p>
+<h2>What I did</h2>
+<ul>
+<li>Built the vehicle and tyre model, and the ESC loop, in MATLAB and Simulink.</li>
+<li>Ran four scenarios covering hard braking and acceleration, with and without steering input.</li>
+<li>Compared front-, rear- and all-wheel drive.</li>
+</ul>
+<h2>Result</h2>
+<p>The controller converged to the optimal wheel slip under varying surface conditions. All-wheel drive outperformed front- and rear-wheel drive, with the clearest margin under combined acceleration and steering.</p>
+<p class="small muted">Advanced Control Systems course project, Ashesi University.</p></div>
+    <aside class="margin" aria-label="More">
+      <div class="box"><h3>Other projects</h3><ul><li><a href="../projects/digital-twin.html">Digital Twin of a Hydraulic Test Bench</a></li><li><a href="../projects/modular-bench.html">Modular Open-Hardware Mechatronics Bench</a></li><li><a href="../projects/trace.html">TRACE: Real-Time PV Characterisation and MPPT</a></li><li><a href="../projects/untracked-pv.html">The Cost of Untracked Solar PV Operation in Ghana</a></li></ul></div>
+    </aside>
+  </div>
+  
+<div class="wide"><figure><div class="fig pad"><img src="../assets/img/escSimulink.png" alt="Simulink diagram of the ESC loop: cost calculation, high-pass filter, demodulation, low-pass filter, integrator and saturated throttle output" loading="lazy" decoding="async"></div><figcaption><b>Fig. 1</b> The ESC loop in Simulink.</figcaption></figure></div>
+<div class="wide"><figure><div class="fig pad"><img src="../assets/img/escResults.png" alt="Tables of final velocity and distance for front-, all- and rear-wheel drive under plain acceleration and acceleration with 5 degrees of steering" loading="lazy" decoding="async"></div><figcaption><b>Fig. 2</b> Acceleration results by drive mode.</figcaption></figure></div>
+<div class="wide pair">
+<figure><div class="fig"><video src="../assets/video/escTyreTractionvid.mp4" autoplay muted loop playsinline preload="auto" aria-label="Simulation video of tyre traction under the controller"></video></div><figcaption><b>Fig. 3</b> Tyre traction in simulation.</figcaption></figure>
+<figure><div class="fig"><video src="../assets/video/escAWDvid.mp4" autoplay muted loop playsinline preload="auto" aria-label="Simulation video of the all-wheel-drive scenario"></video></div><figcaption><b>Fig. 4</b> All-wheel-drive scenario.</figcaption></figure>
+</div>
+  <nav class="pager" aria-label="Project navigation">
+    <a href="../projects/untracked-pv.html"><span class="meta">Previous</span><b>The Cost of Untracked Solar PV Operation in Ghana</b></a>
+    <a class="next" href="../projects/embedded-systems.html"><span class="meta">Next</span><b>Remote-Controlled Rover and Smart Water Pump</b></a>
+  </nav>
+</section>
+</article>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <span>© 2026 Kaare Yirviel Tietaah</span>
+    <a href="mailto:kaare.tietaah@alumni.ashesi.edu.gh">kaare.tietaah@alumni.ashesi.edu.gh</a>
+  </div>
+  <p class="wrap wip">[site under construction]</p>
+</footer>
+<script src="../js/site.js" defer></script>
+</body>
+</html>
