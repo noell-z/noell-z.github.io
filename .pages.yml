@@ -41,7 +41,7 @@ content:
       - { name: dateline_middle, label: Masthead line (middle), type: string }
       - { name: dateline_right, label: Masthead line (right), type: string }
       - { name: share_image, label: Image shown when the site is shared, type: image }
-      - { name: under_construction, label: Show "[site under construction]" at the bottom, type: boolean }
+      - { name: under_construction, label: 'Show the "site under construction" note at the bottom', type: boolean }
 
   - name: home
     label: Home page
