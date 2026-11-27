@@ -95,7 +95,10 @@ figure{margin:0}
 .fig.pad{padding:clamp(10px,2vw,22px)}
 .fig.photo{background:var(--paper-3)}
 figcaption{font:400 14.5px/1.45 var(--serif);font-style:italic;color:var(--ink-2);margin-top:10px}
-figcaption b{font:600 12px/1 var(--sans);font-style:normal;letter-spacing:.08em;text-transform:uppercase;color:var(--ink);margin-right:6px}
+.bio > p:first-child{font-size:clamp(19px,1.9vw,21px);line-height:1.6}
+.bio > p:first-child::first-letter{float:left;font:800 5.1em/.78 var(--display);margin:.06em .1em 0 0;color:var(--ink)}
+.bio h2{font:700 26px/1.15 var(--display);margin:32px 0 12px}
+figcaption b,figcaption strong{font:600 12px/1 var(--sans);font-style:normal;letter-spacing:.08em;text-transform:uppercase;color:var(--ink);margin-right:6px}
 .zoom{overflow:hidden}
 .zoom img{transition:transform .5s var(--ease-out)}
 @media (hover:hover) and (pointer:fine){a:hover .zoom img{transform:scale(1.025)}}

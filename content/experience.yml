@@ -1,0 +1,95 @@
+heading: Experience
+dek: Research, industry and service.
+sections:
+  - title: Research
+    entries:
+      - when: Jun 2026 to now
+        title: Research Assistant
+        org: Engineering Department, Ashesi University
+        text: ''
+        points:
+          - 'Two research projects: the [hydraulic test bench digital twin](/projects/digital-twin.html) and the [modular open-hardware bench](/projects/modular-bench.html).'
+          - Extending [TRACE](/projects/trace.html) toward a journal paper.
+          - Teaching support in Mechatronics and Introduction to Engineering.
+    gallery: []
+    gallery_note: ''
+  - title: Industry
+    entries:
+      - when: Jun to Aug 2025
+        title: Electrical Engineering Intern
+        org: Intelligent Building Solutions Ltd, Nungua, Ghana
+        text: ''
+        points:
+          - Commissioned an HMX-SOS3K CNC busbar machine from first power-up to production, including electrical, mechanical and hydraulic checks.
+          - Wrote the machine’s user manual and standard operating procedures, and trained over 80% of staff in its safe operation.
+          - 'Designed and built a busbar system for a 1 kW solar installation in the factory’s hybrid setup: requirements, conductor sizing and clearances, fabrication and QA, delivered client-ready.'
+          - Modelled panels, racks and control-room layouts in EPLAN and SolidWorks to check fit and clearance before building.
+    gallery:
+      - image: /assets/img/IBSwork0.jpg
+        alt: Interns and staff in hi-vis vests walking between factory buildings
+        fit: cover
+      - image: /assets/img/IBSwork2.jpg
+        alt: Colleagues measuring and marking a panel plate on a workbench
+        fit: cover
+      - image: /assets/img/IBSwork0.5.jpg
+        alt: Kaare crouching beside a row of rooftop solar panels with a tape measure
+        fit: cover
+      - image: /assets/img/IBSwork1.jpg
+        alt: Drawing of a distribution board layout with breakers, surge arresters and changeover switch; client details redacted
+        fit: contain
+      - image: /assets/img/IBSwork3.jpg
+        alt: Drawing of a three-phase busbar connection to a moulded-case breaker with dimensions; client details redacted
+        fit: contain
+      - image: /assets/img/IBSwork4.jpg
+        alt: Installed copper busbars with colour-coded heat-shrink connected to a breaker in a panel
+        fit: cover
+    gallery_note: On site at IBS, workshop layout, rooftop solar work, panel and busbar drawings (client details redacted), and an installed busbar connection.
+  - title: Leadership and service
+    entries:
+      - when: Sep 2024 to Jun 2025
+        title: Career Peer Advisor
+        org: Career Services, Ashesi University
+        text: ''
+        points:
+          - Over 50 one-on-one CV and cover letter reviews for students and alumni.
+          - Helped organise the career fair and departmental events.
+      - when: Apr 2024 to Dec 2025
+        title: Data Analyst
+        org: Ashesi Football and Basketball Associations
+        text: ''
+        points:
+          - Recorded match data for the men’s and women’s seasons, kept records for performance analysis and awards, and supplied league-wide data.
+          - Encouraged participation by both boys and girls.
+      - when: Service project
+        title: Bicycle-powered classroom light
+        org: Berekuso Primary B school
+        text: A pedal-driven generator for lighting during outages.
+        points: []
+    gallery: []
+    gallery_note: ''
+  - title: Teaching and mentoring
+    entries:
+      - when: 2026 to 2027
+        title: Teaching support
+        org: Ashesi University
+        text: ''
+        points:
+          - 'Mechatronics: lab facilitation and grading student presentations.'
+          - 'Introduction to Engineering: advising, grading and mentoring students.'
+      - when: Jan to Jun 2025
+        title: Buddy Up Program volunteer
+        org: Ashesi University
+        text: Mentored first-year students.
+        points: []
+      - when: Sep to Dec 2024
+        title: CAD Peer Tutor
+        org: Ashesi University
+        text: Taught SolidWorks and CutViewer Mill.
+        points: []
+      - when: First year
+        title: Volunteer teaching
+        org: Berekuso high school
+        text: Prepared students for the WASSCE while their teachers were largely absent. We handed the work to a new group when it became clear our arrangement was not sustainable. The experience shaped my interest in education reform.
+        points: []
+    gallery: []
+    gallery_note: ''

@@ -2,16 +2,25 @@
 
 Personal portfolio of Kaare Yirviel Tietaah, live at https://noell-z.github.io.
 
-A static site: plain HTML, one stylesheet (`css/site.css`) and one small script (`js/site.js`). GitHub Pages serves the files as they are.
+## Editing the site
 
-## Editing
+The easy way is **Pages CMS**: go to https://app.pagescms.org, sign in with GitHub, and open this repository. Every page has its own form. Saving commits the change here, and the site rebuilds and republishes by itself within a couple of minutes (watch the **Actions** tab).
 
-All page text lives in `_src/build.mjs`. Change it there, then rebuild every page from this folder:
+Where things live:
+
+- `content/` holds all the text: one YAML file per page, and one Markdown file per project in `content/projects/`.
+- `assets/` holds images, videos, the CV page images and downloads. Upload new files through the Pages CMS media library.
+- `.pages.yml` defines the Pages CMS forms.
+- `_src/build.mjs` turns `content/` into the finished pages in `dist/`. `css/site.css` and `js/site.js` are the design and the small bits of behaviour.
+
+To add a project, create a new entry under **Projects** in Pages CMS. Its file name becomes its web address (for example `my-project.md` becomes `/projects/my-project.html`). Set **Position in the list** to control the order. To show it on the home page, add its file name under **Featured projects** on the Home page form.
+
+## Building on your own computer
 
 ```
-node _src/build.mjs
+npm install
+npm run build
+npm run preview
 ```
 
-Images and videos go in `assets/img` and `assets/video`. The CV is shown as page images in `assets/cv`.
-
-Commit and push to `main`, and GitHub Pages republishes the site within a minute or two.
+Then open http://localhost:8090.

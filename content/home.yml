@@ -1,0 +1,34 @@
+tagline: Robotics · Mechatronics · Control systems
+intro: Electrical and electronics engineer and research assistant at Ashesi University, working on digital twins, educational mechatronics hardware, robotics and power electronic technology for energy systems.
+portrait: /assets/img/profilePicture.jpg
+portrait_alt: Portrait of Kaare Yirviel Tietaah
+links:
+  - label: Email me
+    url: mailto:kaare.tietaah@alumni.ashesi.edu.gh
+  - label: LinkedIn
+    url: https://linkedin.com/in/kaare-tietaah
+  - label: Read my CV
+    url: /cv.html
+  - label: Research interests
+    url: /research.html
+currently:
+  - label: Research
+    text: Building a hydraulic test bench [digital twin](/projects/digital-twin.html) toward HIL control.
+  - label: Hardware
+    text: Designing a [modular teaching bench](/projects/modular-bench.html) with four attachments.
+  - label: Teaching
+    text: Supporting Mechatronics and Introduction to Engineering.
+featured_heading: Featured work
+featured:
+  - project: digital-twin
+    image: /assets/img/hydraulictwinpowertraindrivenvehicle.gif
+    image_alt: Animated simulation of the hydraulic twin driving a vehicle
+    text: A simulation model of a hydraulic test bench, built toward hardware-in-the-loop control. Its seventeen component classes were cross-validated against Simscape Fluids and Amesim.
+  - project: modular-bench
+    image: /assets/img/modularopenpendulum.jpeg
+    image_alt: CAD render of the bench with the Furuta pendulum attachment
+    text: A shared base with four attachments, for teaching control on real hardware.
+  - project: trace
+    image: /assets/img/tracehrdwarelab.jpg
+    image_alt: TRACE hardware on a lab bench
+    text: Presented at IEEE PES/IAS PowerAfrica 2026 in Nairobi.

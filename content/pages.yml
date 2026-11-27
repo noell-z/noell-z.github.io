@@ -1,0 +1,10 @@
+projects_heading: Projects
+projects_dek: Research, coursework and service projects, newest first.
+cv_heading: Curriculum vitae
+cv_dek: The full record of education, research, publications and experience.
+cv_pages:
+  - /assets/cv/cv-1.png
+  - /assets/cv/cv-2.png
+contact_heading: Contact
+contact_dek: For research collaboration or engineering roles.
+contact_note: Based in Accra, Ghana.

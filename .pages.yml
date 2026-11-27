@@ -1,0 +1,220 @@
+# Pages CMS configuration: https://pagescms.org/docs/
+# Every save commits to this repo; the GitHub Action then rebuilds and republishes the site.
+
+media:
+  input: assets
+  output: /assets
+  rename: safe
+  extensions: [png, jpg, jpeg, gif, webp, svg, mp4, webm, mov, pdf, zip]
+
+components:
+  link:
+    type: object
+    fields:
+      - { name: label, label: Text, type: string, required: true }
+      - { name: url, label: Link (https://... or /page.html or an uploaded file), type: string, required: true }
+  entry:
+    type: object
+    fields:
+      - { name: when, label: When, type: string, description: "e.g. Jun 2026 to now" }
+      - { name: title, label: Title, type: string, required: true }
+      - { name: link, label: Title links to (optional), type: string }
+      - { name: org, label: Organisation and place, type: string }
+      - { name: text, label: Short description, type: text, description: "Optional. [text](url) makes a link." }
+      - { name: points, label: Bullet points, type: string, list: true, description: "[text](url) makes a link." }
+
+content:
+  - name: site
+    label: Site settings
+    type: file
+    path: content/site.yml
+    format: yaml
+    fields:
+      - { name: name, label: Full name, type: string, required: true }
+      - { name: short_name, label: Short name (top left), type: string }
+      - { name: title_suffix, label: Browser tab title on home page, type: string }
+      - { name: email, label: Email, type: string }
+      - { name: linkedin, label: LinkedIn URL, type: string }
+      - { name: description, label: Search engine description, type: text }
+      - { name: keywords, label: Search keywords, type: string }
+      - { name: dateline_left, label: Masthead line (left), type: string }
+      - { name: dateline_middle, label: Masthead line (middle), type: string }
+      - { name: dateline_right, label: Masthead line (right), type: string }
+      - { name: share_image, label: Image shown when the site is shared, type: image }
+      - { name: under_construction, label: Show "[site under construction]" at the bottom, type: boolean }
+
+  - name: home
+    label: Home page
+    type: file
+    path: content/home.yml
+    format: yaml
+    fields:
+      - { name: tagline, label: Words under your name, type: string }
+      - { name: intro, label: Short description, type: text }
+      - { name: portrait, label: Portrait, type: image }
+      - { name: portrait_alt, label: Portrait description (for screen readers), type: string }
+      - { name: links, label: Links under the description, component: link, list: true }
+      - name: currently
+        label: Currently
+        type: object
+        list: true
+        fields:
+          - { name: label, label: Label, type: string }
+          - { name: text, label: Text, type: text, description: "[text](url) makes a link." }
+      - { name: featured_heading, label: Featured section heading, type: string }
+      - name: featured
+        label: Featured projects (the first one is the big story)
+        type: object
+        list: true
+        fields:
+          - { name: project, label: Project file name (e.g. digital-twin), type: string, required: true }
+          - { name: image, label: Image, type: image }
+          - { name: image_alt, label: Image description, type: string }
+          - { name: text, label: Blurb, type: text }
+
+  - name: about
+    label: About page
+    type: file
+    path: content/about.yml
+    format: yaml
+    fields:
+      - { name: heading, label: Heading, type: string }
+      - { name: bio, label: Biography, type: rich-text, options: { format: markdown } }
+      - { name: portrait, label: Portrait, type: image }
+      - { name: portrait_alt, label: Portrait description, type: string }
+      - name: facts
+        label: Quick facts (under the portrait)
+        type: object
+        list: true
+        fields:
+          - { name: label, label: Label, type: string }
+          - { name: value, label: Value, type: string }
+      - { name: education_heading, label: Education heading, type: string }
+      - { name: education, label: Education, component: entry, list: true }
+      - { name: skills_heading, label: Skills heading, type: string }
+      - { name: skills_aside, label: Skills side note, type: string }
+      - name: skills
+        label: Skills
+        type: object
+        list: true
+        fields:
+          - { name: label, label: Group, type: string }
+          - { name: text, label: Skills, type: text }
+          - { name: links, label: Linked work, component: link, list: true }
+      - { name: offpitch_label, label: Off the pitch label, type: string }
+      - { name: offpitch, label: Off the pitch text, type: text, description: "[text](url) makes a link." }
+
+  - name: research
+    label: Research page
+    type: file
+    path: content/research.yml
+    format: yaml
+    fields:
+      - { name: heading, label: Heading, type: string }
+      - { name: dek, label: Subtitle, type: string }
+      - { name: statement, label: Research statement, type: rich-text, options: { format: markdown } }
+      - { name: topics_heading, label: Topics heading, type: string }
+      - name: topics
+        label: Topics
+        type: object
+        list: true
+        fields:
+          - { name: name, label: Topic, type: string }
+          - { name: note, label: Related work, type: string, description: "[text](url) makes a link." }
+      - { name: current_heading, label: Current work heading, type: string }
+      - { name: current_aside, label: Current work side note, type: string }
+      - { name: current, label: Current work, component: entry, list: true }
+
+  - name: projects
+    label: Projects
+    type: collection
+    path: content/projects
+    format: yaml-frontmatter
+    filename: "{primary}.md"
+    view:
+      fields: [title, status, order]
+      primary: title
+      sort: [order, title]
+      default: { sort: order, order: asc }
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: order, label: Position in the list (1 = first), type: number }
+      - { name: hidden, label: Hide this project, type: boolean }
+      - name: status
+        label: Status
+        type: select
+        options: { values: [Ongoing, Completed, Published] }
+      - { name: role, label: Your role, type: string }
+      - { name: period, label: When, type: string }
+      - { name: short, label: One-line summary, type: text }
+      - { name: tools, label: Tools, type: string, list: true }
+      - { name: cover, label: Card image, type: image }
+      - { name: cover_alt, label: Card image description, type: string }
+      - name: cover_fit
+        label: Card image fit
+        type: select
+        options: { values: [cover, contain] }
+      - { name: badge_big, label: Card text when there is no image (big), type: string }
+      - { name: badge_small, label: Card text when there is no image (small), type: string }
+      - { name: body, label: Write-up, type: rich-text, options: { format: markdown } }
+      - { name: links, label: Buttons under the write-up, component: link, list: true }
+      - { name: note, label: Small note under the write-up, type: text }
+      - name: figures
+        label: Figures and videos
+        type: object
+        list: true
+        fields:
+          - { name: file, label: Image or video, type: file, required: true }
+          - { name: alt, label: Description (for screen readers), type: string }
+          - { name: caption, label: Caption, type: string, description: "**Fig. 1** makes the label bold." }
+          - name: size
+            label: Size (two halves sit side by side, three thirds in a row)
+            type: select
+            options: { values: [full, half, third, narrow] }
+          - name: frame
+            label: Frame
+            type: select
+            options: { values: [plain, pad, photo, contain] }
+
+  - name: experience
+    label: Experience page
+    type: file
+    path: content/experience.yml
+    format: yaml
+    fields:
+      - { name: heading, label: Heading, type: string }
+      - { name: dek, label: Subtitle, type: string }
+      - name: sections
+        label: Sections
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Section title, type: string }
+          - { name: entries, label: Entries, component: entry, list: true }
+          - name: gallery
+            label: Photo strip
+            type: object
+            list: true
+            fields:
+              - { name: image, label: Image, type: image }
+              - { name: alt, label: Description, type: string }
+              - name: fit
+                label: Fit
+                type: select
+                options: { values: [cover, contain] }
+          - { name: gallery_note, label: Note under the photos, type: string }
+
+  - name: pages
+    label: Projects, CV and Contact pages
+    type: file
+    path: content/pages.yml
+    format: yaml
+    fields:
+      - { name: projects_heading, label: Projects page heading, type: string }
+      - { name: projects_dek, label: Projects page subtitle, type: string }
+      - { name: cv_heading, label: CV page heading, type: string }
+      - { name: cv_dek, label: CV page subtitle, type: string }
+      - { name: cv_pages, label: CV page images (in order), type: image, list: true }
+      - { name: contact_heading, label: Contact page heading, type: string }
+      - { name: contact_dek, label: Contact page subtitle, type: string }
+      - { name: contact_note, label: Contact page note, type: string }

@@ -1,0 +1,39 @@
+heading: Research
+dek: Human-centred robotics, starting with how machines perceive the physical world.
+statement: |
+  At the core of my goals is human-centred robotics research, with a current interest in robot perception, sensing and manipulation. I am motivated by robots that can work alongside people, and what makes that possible is their ability to interact intelligently with the physical world. That starts with how they perceive it. I want to explore how to do this efficiently, possibly through different manufacturing techniques, by drawing from nature and by combining technologies, so that their interactions with people are as safe and comfortable as possible.
+
+  I also want to design solutions for the African continent, because many existing platforms are imported and were designed and trained for Western environments.
+
+  Robotics suits me because it punishes shallow foundations. It only works when the mechanics, electronics, control and software are each done properly and integrated well. It is also a good teaching tool: it lets students practise ideas like control theory that they otherwise meet only on paper.
+topics_heading: Topics
+topics:
+  - name: Mechatronics and robotics
+    note: '[Modular bench](/projects/modular-bench.html)'
+  - name: Control systems
+    note: '[Extremum seeking](/projects/extremum-seeking.html), [MPPT](/projects/trace.html)'
+  - name: Digital twins
+    note: '[Hydraulic test bench](/projects/digital-twin.html)'
+  - name: Embedded and perception hardware
+    note: '[Rover and pump](/projects/embedded-systems.html)'
+  - name: Photovoltaic and power electronics
+    note: '[TRACE](/projects/trace.html), [untracked PV study](/projects/untracked-pv.html)'
+  - name: Engineering education hardware
+    note: '[Modular bench](/projects/modular-bench.html), [twin as teaching platform](/projects/digital-twin.html)'
+  - name: Bio-inspired and embodied systems
+    note: A developing interest
+current_heading: Current work
+current_aside: Ashesi University, 2026 to 2027
+current:
+  - when: Ongoing
+    title: Hydraulic test bench digital twin
+    link: /projects/digital-twin.html
+    text: Toward hardware-in-the-loop control. Manuscript in preparation.
+  - when: Ongoing
+    title: Modular open-hardware mechatronics bench
+    link: /projects/modular-bench.html
+    text: Four attachments on one base. Manuscript in preparation.
+  - when: Ongoing
+    title: TRACE journal extension
+    link: /projects/trace.html
+    text: Hardware improvements and wider validation, building on the PowerAfrica 2026 paper.

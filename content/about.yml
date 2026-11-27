@@ -1,0 +1,66 @@
+heading: About
+bio: |
+  I’m an electrical and electronics engineer from Ashesi University, and I’m currently serving my national service as a research assistant in the Ashesi Engineering Department.
+
+  I work on mechatronic and multidisciplinary systems for problems on the African continent. I like both ends of that work: the early conversations where a problem is still being framed with other people, and the slow, detailed work of making the solution hold up.
+
+  I think about robotics in two ways. Robots are machines that can help society, and trying to build intelligence the way nature did teaches us something about ourselves. I don’t think they replace people. What I care about is the relationship between people and machines, ideally one that makes the relationships between people better.
+portrait: /assets/img/profilePicture.jpg
+portrait_alt: Portrait of Kaare Yirviel Tietaah
+facts:
+  - label: Based in
+    value: Accra, Ghana
+  - label: Nationality
+    value: Ghanaian
+  - label: Now
+    value: Research Assistant, Ashesi University, 2026 to 2027 national service
+education_heading: Education
+education:
+  - when: '2026'
+    title: BSc Electrical and Electronics Engineering
+    org: Ashesi University, Berekuso, Ghana
+    text: ''
+    points:
+      - Cum laude, First Class Honours.
+      - Dean’s Honour List, 2024 to 2026.
+      - Distinctions in Control Systems, Advanced Control Systems, Mechatronics, Embedded Systems and Capstone.
+      - 'Relevant coursework: control systems, advanced control systems, mechatronics, embedded systems, power electronics, power systems analysis.'
+skills_heading: Skills
+skills_aside: Linked to the work that used them
+skills:
+  - label: Modelling and simulation
+    text: MATLAB, Simulink, Simscape Fluids, Simcenter Amesim, RK4 and ZOH discretisation, symbolic dynamics
+    links:
+      - label: Digital twin
+        url: /projects/digital-twin.html
+  - label: Control
+    text: Extremum seeking, MPPT, computed torque, sliding mode, internal model control, HIL testing
+    links:
+      - label: ESC
+        url: /projects/extremum-seeking.html
+      - label: TRACE
+        url: /projects/trace.html
+  - label: Embedded and electronics
+    text: ARM Cortex-M in bare-metal C, ESP32, SEPIC converter design, IGBT switching, sensor interfacing and signal conditioning, motor drive control
+    links:
+      - label: Rover and pump
+        url: /projects/embedded-systems.html
+      - label: TRACE
+        url: /projects/trace.html
+  - label: CAD and electrical design
+    text: SolidWorks, Fusion 360, EPLAN, CutViewer Mill
+    links:
+      - label: Bench
+        url: /projects/modular-bench.html
+      - label: IBS
+        url: /experience.html#industry
+  - label: Programming
+    text: C (register level), C++, MATLAB, Python
+    links: []
+  - label: Communication
+    text: Peer tutoring, mentoring, technical writing, conference presentation
+    links:
+      - label: Teaching
+        url: /experience.html#teaching-and-mentoring
+offpitch_label: Off the pitch
+offpitch: Outside engineering I watch a lot of films and TV shows, and I co-host a [football podcast](https://open.spotify.com/show/6iD5cAboH3phczIHTZfHfH?si=1b9eceb233184f0a) on occasion.

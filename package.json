@@ -1,0 +1,14 @@
+{
+  "name": "noell-z-portfolio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node _src/build.mjs",
+    "preview": "npx -y http-server dist -p 8090 -c-1"
+  },
+  "dependencies": {
+    "gray-matter": "4.0.3",
+    "js-yaml": "4.1.0",
+    "marked": "12.0.2"
+  }
+}
