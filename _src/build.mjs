@@ -72,7 +72,7 @@ const ICON_OUT = '<svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke
 const linkButton = (r, l) => {
   const u = url(r, l.url);
   if (/github\.com/.test(l.url)) return `<a class="btn ghost" href="${u}" target="_blank" rel="noopener">${ICON_GH} ${esc(l.label)}</a>`;
-  if (isExternal(l.url)) return `<a class="btn ghost" href="${u}" target="_blank" rel="noopener">${ICON_OUT} ${esc(l.label)}</a>`;
+  if (isExternal(l.url) || /\.pdf$/i.test(l.url)) return `<a class="btn ghost" href="${u}" target="_blank" rel="noopener">${ICON_OUT} ${esc(l.label)}</a>`;
   return `<a class="btn ghost" href="${u}" download>${ICON_DL} ${esc(l.label)}</a>`;
 };
 

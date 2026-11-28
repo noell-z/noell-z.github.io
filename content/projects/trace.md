@@ -14,7 +14,9 @@ cover: /assets/img/tracehrdwarelab.jpg
 cover_alt: Lab bench with oscilloscope, power supplies, the converter board and a resistive load wired to a laptop
 cover_fit: cover
 note: 'Co-author and capstone supervisor: Dr. Richard Akparibo. Final-year capstone, Ashesi University.'
-links: []
+links:
+  - label: Read the paper (accepted version, PDF)
+    url: /assets/papers/TRACE-PowerAfrica-2026.pdf
 figures:
   - file: /assets/img/TRACEcontextDiagram.png
     alt: 'System diagram: solar panel feeds a SEPIC converter and resistive load; voltage, current and temperature sensing feed an ESP32 running the MPPT algorithm, which logs to a database and web dashboard'
