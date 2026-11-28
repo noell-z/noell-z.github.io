@@ -13,7 +13,7 @@ tools:
 cover: /assets/img/tracehrdwarelab.jpg
 cover_alt: Lab bench with oscilloscope, power supplies, the converter board and a resistive load wired to a laptop
 cover_fit: cover
-note: 'Co-author and capstone supervisor: Dr. Richard Akparibo. Final-year capstone, Ashesi University.'
+note: 'Paper © 2026 IEEE. The PDF is the authors’ accepted version, posted for personal use; the final version will be in IEEE Xplore. Co-author and capstone supervisor: Dr. Richard Akparibo. Final-year capstone, Ashesi University.'
 links:
   - label: Read the paper (accepted version, PDF)
     url: /assets/papers/TRACE-PowerAfrica-2026.pdf
